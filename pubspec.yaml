@@ -1,0 +1,27 @@
+name: waste_at_earn_app
+description: A Flutter application for the waste@earn marketplace.
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  mobile_scanner: ^5.1.2
+  provider: ^6.1.2
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0 # For custom fonts
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
